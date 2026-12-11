@@ -11,6 +11,7 @@ version: "1.0.0"
 date-released: "2026-12-11"
 repository-code: "https://github.com/SABiagini/Louvain"
 license: "MIT"
+doi: "10.5281/zenodo.25095890"
 references:
   - type: article
     title: "Patterns of genetic connectedness between modern and medieval Estonian genomes reveal the origins of a major ancestry component of the Finnish population"
